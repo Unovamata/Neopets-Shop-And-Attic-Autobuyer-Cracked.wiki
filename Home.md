@@ -15,18 +15,9 @@ NeoBuyer+ only works in English. There are no plans to support other languages, 
 
 Please consider starring the project on its official GitHub page. Your support would greatly benefit the project's continued development. NeoBuyer+ has been a product of hundreds of hours of work, and your star would be a small token of appreciation.
 
-## Included Features
 
-* Shop AutoPricer & Quicker SW Searches with the Neon Extension Integration
-* Shop Restock Timer Integration
-* Daily Update Checker
-* Configuration Presets: Save & Load
-* "Almost Abandoned Attic" AutoBuyer & Human-Like Refresher
-* Mail Updates on NeoBuyer+ Development
-* "Kitchen Quest" Solver & Tracker with Analytics
-* "Restock List" Generator & Purchase History
-* Informative Analytics on AutoBuying & Selling
-* Highlighting & Full AutoBuying Options
-* Captcha Annotation & AutoClicking
-* Alert System: Sound & Text-to-Voice Alerts
-* And More!
+# Table of Contents
+
+
+
+## Setting NeoBuyer+ Up
