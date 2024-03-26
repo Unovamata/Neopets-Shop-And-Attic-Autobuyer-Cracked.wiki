@@ -1,4 +1,4 @@
-# How to install the Extension
+# How to Install the Extension
 <br><p align="center">
 <b style="font-size:100px;">🔵🔵🔵 Click the images to activate the GIF 🔵🔵🔵</b>
 </p><br>
