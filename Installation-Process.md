@@ -1,7 +1,9 @@
 # How to install the Extension
-<p align="center">
+<br><p align="center">
 <b style="font-size:100px;">🔵🔵🔵 Click the images to activate the GIF 🔵🔵🔵</b>
 </p><br>
+
+> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Autobuyer's times if you lose out on too many items, but use the tool responsibly.
 
 ## Downloading the Files
 - Download the [Latest Version of NeoBuyer+](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/releases) from the releases page and save these files to any location on your computer.
@@ -28,5 +30,3 @@
 <p align="center" width="800" height="auto">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/How-to-install/03-Installing-NeoBuyer.gif" />
 </p>
-
-> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Autobuyer's times if you lose out on too many items, but use the tool responsibly.
