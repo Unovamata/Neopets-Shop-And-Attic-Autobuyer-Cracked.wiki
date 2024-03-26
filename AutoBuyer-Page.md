@@ -71,6 +71,13 @@ If enabled, the AutoBuyer process will target items exclusively based on its ite
 
 ### Database Functionalities
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
+
+* **Store Numbers to Cycle Through When Stocked:** If a store in this list has stock, the AutoBuyer process will wait the set seconds before navigating to the next shop. Otherwise, it will refresh until the shop stocks.
+* **Store Numbers to Cycle Through When Stocked:** If a store in this list has stock, the AutoBuyer process will wait the set seconds before navigating to the next shop. Otherwise, it will refresh until the shop stocks.
+* **Store Numbers to Cycle Through When Stocked:** If a store in this list has stock, the AutoBuyer process will wait the set seconds before navigating to the next shop. Otherwise, it will refresh until the shop stocks.
+
 ## Enabling the AutoBuyer
 
 ![image](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b238e1df-139b-475d-a3c9-266133a56c72)
