@@ -1,0 +1,64 @@
+# NeoBuyer+ AutoBuyer
+
+<br><p align="center">
+<b style="font-size:100px;">🔵🔵🔵 Images Subject to Change 🔵🔵🔵</b>
+</p>
+<p align="center">
+<b style="font-size:100px;">🔵🔵🔵 Actual Values Removed 🔵🔵🔵</b>
+</p><br>
+
+Welcome to NeoBuyer+. You are currently navigating the AutoBuyer Settings page. For all your Main Shop AutoBuying necessities, this is the window where all your settings are defined and referenced. **If you change any value in this interface, this will be sent to your AutoBuying processes whenever you go to a Main Shop page.**
+
+The AutoBuyer page is the most relevant interface in the entire extension, allowing you to adjust and tinker with the options. Now, go to any Main Shop page, and the AutoBuyer process will automatically navigate profitable shops with the default settings. **However, we advise you to modify these presets promptly based on your necessities.**
+
+Please research accurate times before adjusting any option on this interface. **You could get frozen if you input an incorrect or inconsistent time based on legitimate human restocking activities.**
+
+> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Autobuyer's times if you lose out on too many items, but use the tool responsibly.
+
+## Enabling the AutoBuyer
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/01-AutoBuyer-Settings.png"/></p>
+
+* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+
+## Main Shop Refresh Settings
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/02-AutoBuyer-Settings.png"/></p>
+
+* **AutoBuyer Refresh Time Window:** Specifies the time range to run the AutoBuyer process. If the AutoBuyer process runs unattended for 24 hours, it will only restock at these specific timeframes. 
+
+**For example: [11, 16], the AutoBuyer process will only activate if your local time is greater or equal to 11 AM and if it is less or equal to 16 / 4 PM. If your local time is not within those timeframes, the AutoBuyer process will stop itself.**
+
+**If unsure, leave the default value [0,23] to run the AutoBuyer process anytime you browse a main shop.**
+
+* **Pause the AutoBuyer in Specific Minute Intervals:** Credits to [chrisli-03](https://github.com/chrisli-03). Specifies the time range for pausing the AutoBuyer process.
+
+**For example: Pausing the AutoBuyer process from 05:10 to 05:20 = [10, 20]. You can add multiple intervals if needed: [10, 20, 45, 50].**
+
+* **Minimum Unstocked Refresh:** Specifies the minimum time in milliseconds between refreshes when a main shop is empty; the AutoBuyer process is waiting for stock.
+* **Maximum Unstocked Refresh:** Specifies the maximum time in milliseconds between refreshes when a main shop is empty; the AutoBuyer process is waiting for stock.
+* **Minimum Stocked Refresh:** Minimum time in milliseconds between refreshes when a main shop is stocked; the AutoBuyer process is AutoBuying.
+* **Maximum Stocked Refresh:** Maximum time in milliseconds between refreshes when a main shop is stocked; the AutoBuyer process is AutoBuying.
+* **Minimum Five-Second Rule Refresh:** Minimum time in milliseconds between refreshes when a five-second rule prompt triggers. Occasionally, the Neopian Standard Time goes out of sync, prolonging five-second rules. You may lose out on some items in the more competitive shops, but you will get restock banned less often with this setting activated.
+* **Maximum Five-Second Rule Refresh:** Maximum time in milliseconds between refreshes when a five-second rule prompt triggers. Occasionally, the Neopian Standard Time goes out of sync, prolonging five-second rules. You may lose out on some items in the more competitive shops, but you will get restock banned less often with this setting activated.
+
+## Enabling the AutoBuyer
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/03-AutoBuyer-Settings.png"/></p>
+
+* **Maximum Five-Second Rule Refresh:** Maximum time in milliseconds between refreshes when a five-second rule prompt triggers. Occasionally, the Neopian Standard Time goes out of sync, prolonging five-second rules. You may lose out on some items in the more competitive shops, but you will get restock banned less often with this setting activated.
+
+## Enabling the AutoBuyer
+
+![image](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b238e1df-139b-475d-a3c9-266133a56c72)
+
+* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+
+## Enabling the AutoBuyer
+
+![image](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b238e1df-139b-475d-a3c9-266133a56c72)
+
+* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
