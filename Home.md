@@ -15,10 +15,12 @@ NeoBuyer+ only works in English. There are no plans to support other languages, 
 
 Please consider starring the project on its official GitHub page. Your support would greatly benefit the project's continued development. NeoBuyer+ has been a product of hundreds of hours of work, and your star would be a small token of appreciation.
 
+<br>
+<div align="center">
+  <a href="https://www.buymeacoffee.com/Unovamata" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+</div>
 
 # Table of Contents
-
-
 
 ## Setting NeoBuyer+ Up
 * [How to Install the Extension](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Installation-Process)
