@@ -74,9 +74,12 @@ If enabled, the AutoBuyer process will target items exclusively based on its ite
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
 
-* **Store Numbers to Cycle Through When Stocked:** If a store in this list has stock, the AutoBuyer process will wait the set seconds before navigating to the next shop. Otherwise, it will refresh until the shop stocks.
-* **Store Numbers to Cycle Through When Stocked:** If a store in this list has stock, the AutoBuyer process will wait the set seconds before navigating to the next shop. Otherwise, it will refresh until the shop stocks.
-* **Store Numbers to Cycle Through When Stocked:** If a store in this list has stock, the AutoBuyer process will wait the set seconds before navigating to the next shop. Otherwise, it will refresh until the shop stocks.
+* **Minimum Profit to Click Item:** The AutoBuyer process will only buy an item if its **Profit Margin** surpasses the amount inputted in this field. This setting only applies while using the item database.
+* **Minimum Profit Percentage to Click Item:** The AutoBuyer process will buy an item only if its Profit Percentage is greater than the amount provided. This setting only applies while using the item database. We recommend only using the "Minimum Profit to Click Item." Use decimal numbers only. For Example: 0.5 (50% profitability margin)
+* **Estimated Profit of Items not in Item DB:** The AutoBuyer process will assume the default profit amount inputted in this field for items not found in the database. This feature can come in handy for new, unlisted items.
+* **Minimum Rarity to Click Profitable Items:** The AutoBuyer process will only acquire items over that rarity threshold. Minimum rarity: 1. Maximum rarity: 100.
+* **Use a Blacklist of Items to not Purchase:** The AutoBuyer process will prevent clicking on Blacklisted items, irrespective of whether those items meet the profit criteria. Blacklists override other settings, ensuring the AutoBuyer process does not buy any Blacklisted items. This feature is useful for countering inaccurate or outdated price estimates in the item database.
+* **Blacklist:** The list used to not buy items based on the database entries. Enter one item per line, its order is not important.
 
 ## Enabling the AutoBuyer
 
