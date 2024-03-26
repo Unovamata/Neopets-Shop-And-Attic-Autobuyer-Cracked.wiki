@@ -1,7 +1,7 @@
 # NeoBuyer+ AutoBuyer
 
 <br><p align="center">
-<b style="font-size:100px;">🔵🔵🔵 Images Subject to Change 🔵🔵🔵</b>
+<b style="font-size:100px;">🔵🔵🔵 Images & Options Subject to Change 🔵🔵🔵</b>
 </p>
 <p align="center">
 <b style="font-size:100px;">🔵🔵🔵 Actual Values Removed 🔵🔵🔵</b>
@@ -44,12 +44,32 @@ Please research accurate times before adjusting any option on this interface. **
 * **Minimum Five-Second Rule Refresh:** Minimum time in milliseconds between refreshes when a five-second rule prompt triggers. Occasionally, the Neopian Standard Time goes out of sync, prolonging five-second rules. You may lose out on some items in the more competitive shops, but you will get restock banned less often with this setting activated.
 * **Maximum Five-Second Rule Refresh:** Maximum time in milliseconds between refreshes when a five-second rule prompt triggers. Occasionally, the Neopian Standard Time goes out of sync, prolonging five-second rules. You may lose out on some items in the more competitive shops, but you will get restock banned less often with this setting activated.
 
-## Enabling the AutoBuyer
+## Store & Inventory Settings
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/03-AutoBuyer-Settings.png"/></p>
 
-* **Maximum Five-Second Rule Refresh:** Maximum time in milliseconds between refreshes when a five-second rule prompt triggers. Occasionally, the Neopian Standard Time goes out of sync, prolonging five-second rules. You may lose out on some items in the more competitive shops, but you will get restock banned less often with this setting activated.
+* **Refresh Shops Only When Unstocked:** If enabled, the AutoBuyer process will only refresh a shop if it has not been stocked yet. After buying all the profitable items in one stock, the AutoBuyer process will halt until the next time the shop does not have stock. The AutoBuyer process will not continuously refresh or navigate to other shops; the process will stop. 
+
+**To clarify, this setting will not detect Shop Clears.** 
+If active, set "Store Numbers to Cycle Through When Stocked" to [].
+
+This feature can help while restocking with multiple tabs open, minimizing Restock Bans.
+* **Store Numbers to Cycle Through When Stocked:** If a store in this list has stock, the AutoBuyer process will wait the set seconds before navigating to the next shop. Otherwise, it will refresh until the shop stocks.
+* **Minimum Items for Store to be Considered Stocked:** If you input 'X' in this field and a store has 'X' items in stock, then the AutoBuyer process will consider it stocked and wait a few seconds before navigating to the next shop. Otherwise, it will navigate to the next shop immediately.
+* **Use Item Database Value Estimates:** 
+
+The AutoBuyer process keeps track of 3 constants: **Price, Value, and Profit.**
+
+* **Price:** Price is the item's stocking price, what you pay to buy the item.<br>
+* **Value:** Value is the item's market value without the stocking Price subtraction.<br>
+* **Profit:** Profit is the result of the Value minus the stocking Price.
+
+If enabled, the AutoBuyer process will target items exclusively based on its item database and its preset settings. More on this setting later.
+
+* **AutoBuyer Restock List:** With the Restocking List method, this setting will dictate the items and the priority the extension will give a potential item in stock. The restocking list must be ordered from most profitable to least profitable. You can group by store. Restocking lists need to be updated manually over time. You can use the "Restock List" generator inside the "Tools" menu to create custom lists automatically.
+
+### Database Functionalities
 
 ## Enabling the AutoBuyer
 
