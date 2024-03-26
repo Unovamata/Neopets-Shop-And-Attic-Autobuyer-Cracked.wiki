@@ -33,6 +33,9 @@ Please consider starring the project on its official GitHub page. Your support w
 * [Auto Shop Pricer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 * [Auto Kitchen Quest Solver](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 
+## NeoBuyer+ Mail
+* [NeoBuyer+ Mail Inbox](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+
 ## NeoBuyer+ Tools
 * [Purchase History](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 * [Item Database](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
