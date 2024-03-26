@@ -27,3 +27,6 @@ Please consider starring the project on its official GitHub page. Your support w
 
 ## NeoBuyer+ Features
 * [AutoBuyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [AutoBuyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [AutoBuyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [AutoBuyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
