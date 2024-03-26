@@ -15,36 +15,18 @@ NeoBuyer+ only works in English. There are no plans to support other languages, 
 
 Please consider starring the project on its official GitHub page. Your support would greatly benefit the project's continued development. NeoBuyer+ has been a product of hundreds of hours of work, and your star would be a small token of appreciation.
 
-## New Features
-
-- Cleaner interfaces with better navigation.
-- [Neon](https://chrome.google.com/webstore/detail/neon/hpbfhmapaaocfnpmbikclmeokcgpljnm "Neon") extension integration for quicker SW searches.
-- User's shop auto-pricer.
-- Shop restock timer.
-- Daily update checker.
-- Better "Quickstock."
-- Save and load configuration presets.
-- "Almost Abandoned Attic" AutoBuyer.
-- NeoBuyer+ Mail updates on development.
-- Wait times to circumvent 5 second rule desyncs.
-- Detect and only restock on "Shop Clears".
-- Auto "Kitchen Quest" solver and tracker with analytics.
-- Improved and intelligent haggling system.
-- "Restock List" generator.
-- Bypass "Confirm" pop-up when buying items from main shops.
-- Informative analytics about your AutoBuying and selling activities.
-- Human-like AutoAttic refresher.
-
 ## Included Features
 
-- Highlighting instead of autobuying
-- Full autobuying with auto-clicking confirm
-- Captcha annotation with auto-clicking captcha
-- Purchase history page with rarity & estimated profits
-- Manual restock list or automatic item database
-- Refresh intervals and stocked status check
-- Alert system with sound and text-to-voice alerts
-- Second most valuable item option for low internet connection
-- Scheduled operation between certain hours
-- Ability to view current item database
-- Minimum profit percentage and NPS threshold for purchasing items
+* Shop AutoPricer & Quicker SW Searches with the Neon Extension Integration
+* Shop Restock Timer Integration
+* Daily Update Checker
+* Configuration Presets: Save & Load
+* "Almost Abandoned Attic" AutoBuyer & Human-Like Refresher
+* Mail Updates on NeoBuyer+ Development
+* "Kitchen Quest" Solver & Tracker with Analytics
+* "Restock List" Generator & Purchase History
+* Informative Analytics on AutoBuying & Selling
+* Highlighting & Full AutoBuying Options
+* Captcha Annotation & AutoClicking
+* Alert System: Sound & Text-to-Voice Alerts
+* And More!
