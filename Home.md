@@ -21,3 +21,4 @@ Please consider starring the project on its official GitHub page. Your support w
 
 
 ## Setting NeoBuyer+ Up
+* [How to Install the Extension](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Installation-Process)
