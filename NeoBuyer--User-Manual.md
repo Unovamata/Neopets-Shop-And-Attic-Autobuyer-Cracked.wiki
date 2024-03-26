@@ -38,9 +38,9 @@ Please consider starring the project on its official GitHub page. Your support w
 * [Item Database](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 * [Restock List Generator](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 
-## NeoBuyer+ Export & Load Configuration Presets
+### NeoBuyer+ Export & Load Configuration Presets
 * [Export & Load Presets](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 
-## NeoBuyer+ Community
+### NeoBuyer+ Community
 * [FAQs](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 * [Credits](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
