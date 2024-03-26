@@ -26,7 +26,7 @@ Please consider starring the project on its official GitHub page. Your support w
 * [How to Install the Extension](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Installation-Process)
 
 ## NeoBuyer+ AutoBuyers
-* [AutoBuyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [Auto Main Shop Buyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 * [Auto Almost Abandoned Attic](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 
 ## NeoBuyer+ Auto Shop Wizard
