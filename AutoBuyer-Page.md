@@ -111,26 +111,28 @@ This is a very complex system, modifying the default multipliers can generate un
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/05-AutoBuyer-Settings.png"/></p>
 
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+* **Refresh Through Page Load Failures:** If Neopets' servers reject a request and the page fails to load, this feature will automatically refresh the page after a few seconds.
+* **Minimum Refresh Time Per Page Error:** Specifies the minimum time in milliseconds between refreshes when an error appears on a page.
+* **Maximum Refresh Time Per Page Error:** Specifies the maximum time in milliseconds between refreshes when an error appears on a page.
+* **Auto-Click Captcha:** This system waits for the set milliseconds before inputting the offer and solving the captcha to mimic human behavior. The AutoBuyer process can solve these queries immediately, but that can lead to account freezes.
+* **Minimum Total Time on Haggling Page:** This setting specifies the minimum time in milliseconds spent on the haggling page, including offer inputting and captcha detection and clicking. Lower times signify lower haggling times.
+* **Maximum Total Time on Haggling Page:** This setting specifies the maximum time in milliseconds spent on the haggling page, including offer inputting and captcha detection and clicking. Lower times signify lower haggling times.
+* **Annotate Captcha with Pet's Location:** If enabled, this feature will mark the pet's position within the captcha image with a red dot.
 
-## Enabling the AutoBuyer
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/01-AutoBuyer-Settings.png"/></p>
-
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
-
-## Enabling the AutoBuyer
+## Visual Settings
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/01-AutoBuyer-Settings.png"/></p>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/06-AutoBuyer-Settings.png"/></p>
 
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+* **Show Status Banner:** This setting toggles the banner text shown on the shop pages.
+* **Highlight Desired Shop Items:** The AutoBuyer process will highlight items of interest based on your configuration presets. The highest valued item in stock is highlighted in orange, while other items of interest will be highlighted in green.
+* **Pause Extra Time After Successful Purchase:** If enabled, this setting determines the pause duration in milliseconds after a successful Main Shop purchase.
 
-## Enabling the AutoBuyer
+## Alert Settings
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/01-AutoBuyer-Settings.png"/></p>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/07-AutoBuyer-Settings.png"/></p>
 
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+* **Show Chrome Notifications:** The AutoBuyer process will send notifications when important events occur. For example: Purchases, Shop Clears, and More
+* **Change Page Information:** If enabled, the AutoBuyer process will change the titles on tabs to reflect the status of the AutoBuyer process.
+* **Sound Alerts:** If enabled, the AutoBuyer process will provide audible notifications during page actions.
