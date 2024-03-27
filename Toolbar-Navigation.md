@@ -28,3 +28,8 @@
     * **Config Presets:** Whenever you need to update the extension or send your configuration presets to another instance of the extension, you can navigate to this menu to load and save configuration presets you or other users generated.
 
 ## Toolbar Buttons
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/Toolbar/02-Toolbar.png?raw=true"/></p>
+
+* **Donate:** If you find the extension valuable you can always send a small [Donation](https://www.buymeacoffee.com/unovamata) to the developer of the extension.
+* **Star:** If you find the extension valuable you can always [Star](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked) the project in its Github landing page.
