@@ -27,7 +27,7 @@ Please consider starring the project on its official GitHub page. Your support w
 * [How to Navigate the Toolbar](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Toolbar-Navigation)
 
 ## NeoBuyer+ AutoBuyers
-* [Auto Main Shop Buyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [Auto Main Shop Buyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer)
 * [Auto Almost Abandoned Attic Buyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoAttic)
 
 ## NeoBuyer+ Auto Shop Wizard
