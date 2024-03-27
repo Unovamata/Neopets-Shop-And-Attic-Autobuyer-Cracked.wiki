@@ -38,14 +38,24 @@ Remember that the extension keeps track of 3 constants **Price, Value, and Profi
 * **Price:** The item's stocking price.
 * **Shop Name:** The shop name where the extension got the item. This field helps the Analytics to calculate your best times and ratios based on purchase times.
 * **Status:** There are only 5 possible states the extension can tag an item's status:
-    * Bought: The item was successfully purchased.
-    * Sold Out: The attempted item is no longer for sale.
-    * "Five-Second Rule": The extension attempted to purchase an item, but the AutoBuyer process failed because the extension bought an item within the last 5 seconds.
-    * Attempted: This only applies to the AutoAttic process. This alert means the AutoBuyer process attempted to purchase the item. The extension will create another entry in the Purchase History detailing the new status.
-    * Not Enough Neopoints: The extension will purchase items regardless of the Neopoints in hand. This alert occurs whenever the user does not hand in enough funds to buy an item.
+    * **Bought:** The item was successfully purchased.
+    * **Sold Out:** The attempted item is no longer for sale.
+    * **"Five-Second Rule":** The extension attempted to purchase an item, but the AutoBuyer process failed because the extension bought an item within the last 5 seconds.
+    * **Attempted:** This only applies to the AutoAttic process. This alert means the AutoBuyer process attempted to purchase the item. The extension will create another entry in the Purchase History detailing the new status.
+    * **Not Enough Neopoints:** The extension will purchase items regardless of the Neopoints in hand. This alert occurs whenever the user does not hand in enough funds to buy an item.
 * **Rarity:** The item's rarity index is handy for Database Purchases.
 * **Est. Value:** The item's market value without the stocking Price subtraction.
 * **Est. Profit:** The result of the Value minus the stocking Price.
 * **JN:** If clicked, this shortcut will create a new tab, redirecting the user to JellyNeo's database based on a specific row of the database.
 
 ## History Analytics
+
+* **General Total Profit vs Total Attempted Value:**
+* **Main Shops Average Purchase Ratio:**
+* **Almost Abandoned Attic Average Purchase Ratio:**
+* **Profit Per Hour of the Day:**
+* **Ratio Per Hour of the Day:**
+* **Most Profitable Shops:**
+* **Most Commonly Bought Items:**
+* **Most Valuable Bought Items:**
+* **Profits Over Time:**
