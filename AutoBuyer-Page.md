@@ -112,24 +112,25 @@ This is a very complex system, modifying the default multipliers can generate un
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/05-AutoBuyer-Settings.png"/></p>
 
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
 
 ## Enabling the AutoBuyer
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/01-AutoBuyer-Settings.png"/></p>
 
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
 
 ## Enabling the AutoBuyer
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/01-AutoBuyer-Settings.png"/></p>
 
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
 
 ## Enabling the AutoBuyer
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/01-AutoBuyer-Settings.png"/></p>
 
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
