@@ -50,12 +50,12 @@ Remember that the extension keeps track of 3 constants **Price, Value, and Profi
 
 ## History Analytics
 
-* **General Total Profit vs Total Attempted Value:**
-* **Main Shops Average Purchase Ratio:**
-* **Almost Abandoned Attic Average Purchase Ratio:**
-* **Profit Per Hour of the Day:**
-* **Ratio Per Hour of the Day:**
-* **Most Profitable Shops:**
-* **Most Commonly Bought Items:**
-* **Most Valuable Bought Items:**
-* **Profits Over Time:**
+* **General Total Profit vs Total Attempted Value:** This chart is the sum of your total attempted Value over the Profit you obtained over time. A success ratio close to 8% is deemed excellent for the extension. In contrast, a ratio below 8% suggests a need to reduce your AutoBuying times. When adjusting your AutoBuyer times, clearing your purchase History ensures consistent ratios. Moreover, if you only attempt for the most profitable items, your ratio may be heavily skewed.
+* **Main Shops Average Purchase Ratio:** This is the probability of purchasing any item in Neopia's Main Shops.
+* **Almost Abandoned Attic Average Purchase Ratio:** This is the probability of purchasing any item in the Almost Abandoned Attic.
+* **Profit Per Hour of the Day:** This chart details your most profitable hours. Activate the extension within the timeframes that grant you the most returns.
+* **Ratio Per Hour of the Day:** This chart details the probability of purchasing an item compared to other hours of the day. The greater the amount, the more likely the extension can buy items at that specific hour.
+* **Most Profitable Shops:** Shops with the highest return on investment.
+* **Most Commonly Bought Items:** The most commonly purchased items regardless of shop type.
+* **Most Valuable Bought Items:** The most Valuable items purchased by the user.
+* **Profits Over Time:** A timeline detailing the progress and profitability amount per month the extension has had over time.
