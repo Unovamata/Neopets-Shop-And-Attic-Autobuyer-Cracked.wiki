@@ -23,4 +23,4 @@ The database interface separates into pages because of the sheer volume of items
 * **Name:** This entry equates to the name of an item present in a specific row of the database.
 * **Rarity:** This entry equates to the rarity of an item present in a specific row of the database.
 * **Price:** This entry equates to the **selling price** of an item present in a specific row of the database.
-* **JN:** If clicked, this entry creates a new tab to JellyNeo's database to visualize the item's data in greater depth.
+* **JN:** If clicked, this shortcut will create a new tab, redirecting the user to JellyNeo's database based on a specific row of the database.
