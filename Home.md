@@ -38,7 +38,7 @@ Please consider starring the project on its official GitHub page. Your support w
 * [NeoBuyer+ Mail Inbox](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 
 ## NeoBuyer+ Tools
-* [Purchase History](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [Purchase History](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/History)
 * [Item Database](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Item-Database)
 * [Restock List Generator](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
 
