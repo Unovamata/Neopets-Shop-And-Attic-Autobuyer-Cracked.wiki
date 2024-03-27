@@ -7,6 +7,13 @@
 <b style="font-size:100px;">🔵🔵🔵 Actual Values Removed 🔵🔵🔵</b>
 </p><br>
 
+You are currently navigating the AutoAttic Buyer Settings page. For any Almost Abandoned Attic purchases, this is the window where all your settings are defined and referenced. If you change any value in this interface, these changes will be sent to your AutoAttic process whenever you go to the Almost Abandoned Attic page.
+
+The AutoAttic page possesses its own Restocking List. If you use the list feature for auto buying, you must generate your own Restock List for the Almost Abandoned Attic. If you start the AutoAttic process, you must update the “Last Restock Time” in the settings menu. Without this, the AutoAttic would refresh at incorrect intervals.
+
+Please research “Last Restock Times” to configure the AutoAttic process. Although the AutoAttic system can correct itself if more recent “Last Restock Times” arise, it is essential to note that this change is necessary for AutoAttic to purchase items optimally. You can navigate to the “Attic Antics” boards where most other users post their “Last Restock Time.”
+
+
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Extension's times if you lose out on too many items, but use the tool responsibly.
 
 ## Enabling the AutoAttic Process
