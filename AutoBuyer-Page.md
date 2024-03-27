@@ -87,7 +87,14 @@ If enabled, the AutoBuyer process will target items exclusively based on its ite
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/04-AutoBuyer-Settings.png"/></p>
 
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+* **Auto-Click Items in Main Shops:** This option allows the AutoBuyer to automatically click items in shop stocks if said items are either present in the Restocking List or the Item Database.
+* **Minimum Click Item Image:** Specifies the minimum clicking speed in milliseconds for the AutoBuyer process to click on a desired item in the Main Shop's stock after the page loads.
+* **Maximum Click Item Image:** Specifies the maximum clicking speed in milliseconds for the AutoBuyer process to click on a desired item in the Main Shop's stock after the page loads.
+* **Go for 2nd Best Item:** This setting is better suited for slower internet connections. Instead of aiming for the best item in stock, the AutoBuyer process prioritizes the second-best item for a better chance of success. If enabled, the AutoBuyer process will still buy the sole worthwhile item if only one is available for purchase.
+* **Auto-Click Confirm Window:** Enables the AutoBuyer process to Auto-Click the confirm window buttons during purchases.
+* **Bypass Confirm Window:** If active, the AutoBuyer process will bypass the confirm pop-up Neopets generates, redirecting the user straight to the haggling page. This option disables Click Confirm Times.
+* **Minimum Click Confirm Purchase:** Specifies the minimum clicking speed in milliseconds for the AutoBuyer process to click the 'Yes' button in the 'Are you sure' purchase confirm window after clicking a desired item to purchase.
+* **Maximum Click Confirm Purchase:** Specifies the maximum clicking speed in milliseconds for the AutoBuyer process to click the 'Yes' button in the 'Are you sure' purchase confirm window after clicking a desired item to purchase.
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
