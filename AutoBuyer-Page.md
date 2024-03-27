@@ -95,30 +95,41 @@ If enabled, the AutoBuyer process will target items exclusively based on its ite
 * **Bypass Confirm Window:** If active, the AutoBuyer process will bypass the confirm pop-up Neopets generates, redirecting the user straight to the haggling page. This option disables Click Confirm Times.
 * **Minimum Click Confirm Purchase:** Specifies the minimum clicking speed in milliseconds for the AutoBuyer process to click the 'Yes' button in the 'Are you sure' purchase confirm window after clicking a desired item to purchase.
 * **Maximum Click Confirm Purchase:** Specifies the maximum clicking speed in milliseconds for the AutoBuyer process to click the 'Yes' button in the 'Are you sure' purchase confirm window after clicking a desired item to purchase.
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+* **Auto-Enter Offer:** Makes the AutoBuyer process enter offers with slight price variations using a random function, typing in a human-like manner.
+* **Use Custom Multipliers for Haggle Generation:** This setting toggles custom haggling multipliers to generate a typeable haggle.
 
-## Enabling the AutoBuyer
+<p align="center"><b>Output Haggle = Rounded(Asking Price + (Asking Price<sup>Z</sup>)).<br>
+Where Z is equal to a random number between X & Y (Exclusive).</b></p>
 
-![image](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b238e1df-139b-475d-a3c9-266133a56c72)
+This is a very complex system, modifying the default multipliers can generate unexpected haggles, losing out on items. 
+<br>**Do not change these values unless you know what you are doing.**
+* **Minimum Haggle Power:** The minimum number to power the Asking Price to, in decimals.
+* **Maximum Haggle Power:** The maximum number to power the Asking Price to, in decimals.
 
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+## Captcha Handling
 
-## Enabling the AutoBuyer
-
-![image](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b238e1df-139b-475d-a3c9-266133a56c72)
-
-* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
-
-## Enabling the AutoBuyer
-
-![image](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b238e1df-139b-475d-a3c9-266133a56c72)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/05-AutoBuyer-Settings.png"/></p>
 
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
 
 ## Enabling the AutoBuyer
 
-![image](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b238e1df-139b-475d-a3c9-266133a56c72)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
+
+* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+
+## Enabling the AutoBuyer
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
+
+* **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
+
+## Enabling the AutoBuyer
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
 
 * **Main Shop Autobuyer Enabled:** When the slider is blue, the option is active. This option enables or disables the AutoBuyer Process.
