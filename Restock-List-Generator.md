@@ -24,6 +24,14 @@
 * **JellyNeo's Data:** In this input field, you can paste your JellyNeo's copied data. This box sends data to the extension to parse into a usable Restocking List.
 * **Resulting Restock List:** This is the resulting data from JellyNeo's data into something the extension can utilize for AutoBuying. After parsing your Restocking List, copy your new Restocking List and either append it or replace it on your AutoBuyer or AutoAttic lists.
 
+## Store & Inventory Settings
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/04aa89854900104043f792ff7978c86cd12b46bc/Autobuyer/Wiki/Restock%20List/04-Restock-List.png"/></p>
+
+* **AutoBuyer Restock List:** With the Restocking List method, this setting will dictate the items and the priority the extension will give a potential item in stock. The restocking list must be ordered from most profitable to least profitable. You can group by store. Restocking lists need to be updated manually over time. You can use the "Restock List" generator inside the "Tools" menu to create custom lists automatically.
+* **Attic Restock List:** With the Restocking List method, this setting will dictate the items and the priority the extension will give a potential item in stock. The restocking list must be ordered from most profitable to least profitable. You can group by store. Restocking lists need to be updated manually over time. You can use the "Restock List" generator inside the "Tools" menu to create custom lists automatically.
+
 ## Restock List Generator Usage Guide
 
 1. Click the **"Shops Directory"** button on the Restock List Generator page to open JellyNeo's Shop Directory.
