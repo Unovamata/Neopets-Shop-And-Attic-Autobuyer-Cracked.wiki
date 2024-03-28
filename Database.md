@@ -3,13 +3,12 @@
 <b style="font-size:100px;">🔵🔵🔵 Images, Options, & Descriptions Subject to Change 🔵🔵🔵</b>
 </p><br>
 
+**This page is read-only as it is handy to reference and search items that NeoBuyer can parse while AutoBuying.**<br>
+The database organizes based on the object's Selling Price, going from most to least profitable.
+
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Extension's times if you lose out on too many items, but use the tool responsibly.
 The database interface separates into pages because of the sheer volume of items in the Neopia. Thankfully, you can navigate this database if needed.
 
-## Database Nature
-
-**This page is read-only as it is handy to reference and search items that NeoBuyer can parse while AutoBuying.**<br>
-The database organizes based on the object's Selling Price, going from most to least profitable.
 
 ## Database Navigation
 
