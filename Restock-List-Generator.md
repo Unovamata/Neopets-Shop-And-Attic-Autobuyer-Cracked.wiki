@@ -17,7 +17,6 @@
 ### Buttons
 
 * **Shops Directory Button:** If clicked, this button will create a new window to redirect the user to [JellyNeo's Shop Directory](https://www.jellyneo.net/?go=shopsdirectory). On that page, you can browse JellyNeo's database to check what items specific shops stock for restock list creation.
-* **Tutorial Button:** If clicked, this button will create a new window to the User Manual.
 
 ### Restock List Parser & Generator
 
