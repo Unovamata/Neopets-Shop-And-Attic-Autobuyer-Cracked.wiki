@@ -21,11 +21,13 @@
   * **History:** A list detailing your purchase history with Analytics detailing the most profitable times, ratios, and monthly profit margins.
   * **Database:** A read-only page where you can find all the items the extension can parse while AutoBuying.
   * **Restock List:** A restock list generator for those interested in  Restock List usage while AutoBuying.
+  * **Config Presets:** Whenever you need to update the extension or send your configuration presets to another instance of the extension, you can navigate to this menu to load and save configuration presets you or other users generated.
 
-  * **Community:** In this menu, you can find all the information regarding the community aspects of the extension, from Frequently Asked Questions and Credits to Configuration Presets for AutoBuying.
-    * **FAQs:** A list of frequently asked questions made by the community.
-    * **Credits:** This is a list of contributions to the extension.
-    * **Config Presets:** Whenever you need to update the extension or send your configuration presets to another instance of the extension, you can navigate to this menu to load and save configuration presets you or other users generated.
+  * **Github:** In this menu, you can find all the information regarding the repository aspects of the extension. Here are the Frequently Asked Questions, Bug Reports, Feature Requests, and Credits of the extension.
+    * **FAQs:** When clicked, a window will appear, redirecting the user to a list of frequently asked questions made by the community on the GitHub User Manual page.
+    * **Bug Report:** When clicked, a window will appear, redirecting the user to GitHub's issue creation page of the repository.
+    * **Suggestions:** When clicked, a window will appear, redirecting the user to GitHub's Feature Request forum of the repository.
+    * **Credits:** When clicked, a window will appear, redirecting the user to a list of contributions to the extension on the GitHub User Manual page.
 
 ## Toolbar Buttons
 <p align="center">
@@ -33,3 +35,9 @@
 
 * **Donate:** If you find the extension valuable you can always send a small [Donation](https://www.buymeacoffee.com/unovamata) to the developer of the extension.
 * **Star:** If you find the extension valuable you can always [Star](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked) the project in its Github landing page.
+
+## User Manual Button
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Toolbar/03-Toolbar.png"/></p>
+
+* **User Manual:** When clicked, a window will appear, redirecting the user to the Repository's User Manual based on the page the action triggered. For example, if a user clicks the "User Manual" button on the AutoPricer page, the window will open in the User Manual's AutoPricer tutorial page.
