@@ -12,7 +12,7 @@
 ## History Information
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Restock%20List/01-Restock-List.png"/></p>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/History/01-History.png"/></p>
 
 
 ### Buttons
