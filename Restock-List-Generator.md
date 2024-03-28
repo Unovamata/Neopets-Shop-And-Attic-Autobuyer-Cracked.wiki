@@ -9,6 +9,11 @@
 
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Extension's times if you lose out on too many items, but use the tool responsibly.
 
+## Restocking List Options
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Restock%20List/01-Restock-List.png"/></p>
+
 ## Restock List Generator Usage Guide
 
 1. Click the **"Shops Directory"** button in the Restock List Generator page, this will open JellyNeo's Shop Directory.
@@ -33,11 +38,6 @@
 **Note: Inflated items will always go first regardless of profit margin.**<br>
 
 6. Select all entries **(Ctrl + A)** and then copy them, to ultimately paste them in the **"Restock List"** input field. With that, your **"Restock List"** will automatically sync with what the AutoBuyer and AutoAttic will reference for AutoBuying.
-
-## Restocking List Options
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Restock%20List/01-Restock-List.png"/></p>
 
 ### Buttons
 
