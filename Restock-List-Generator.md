@@ -14,10 +14,20 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Restock%20List/01-Restock-List.png"/></p>
 
+### Buttons
+
+* **Shops Directory Button:** If clicked, this button will create a new window to redirect the user to [JellyNeo's Shop Directory](https://www.jellyneo.net/?go=shopsdirectory). On that page, you can browse JellyNeo's database to check what items specific shops stock for restock list creation.
+* **Tutorial Button:** If clicked, this button will create a new window to the User Manual.
+
+### Restock List Parser & Generator
+
+* **JellyNeo's Data:** In this input field, you can paste your JellyNeo's copied data. This box sends data to the extension to parse into a usable Restocking List.
+* **Resulting Restock List:** This is the resulting data from JellyNeo's data into something the extension can utilize for AutoBuying. After parsing your Restocking List, copy your new Restocking List and either append it or replace it on your AutoBuyer or AutoAttic lists.
+
 ## Restock List Generator Usage Guide
 
-1. Click the **"Shops Directory"** button in the Restock List Generator page, this will open JellyNeo's Shop Directory.
-2. Choose a shop for which you want to create a restock list. Then, find and click the **"![](https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/src/options/Tools/db.png)"** icon below to the selected shop to browse the possible items to be stocked in said shop.
+1. Click the **"Shops Directory"** button on the Restock List Generator page to open JellyNeo's Shop Directory.
+2. Choose a shop to create a Restock List for. Then, find and click the **"![](https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/src/options/Tools/db.png)"** icon below to the selected shop to browse the possible items stocked in said shop.
 3. After the page loads, use the search filters to adjust the parameters based on your needs:
 
 * **Database Page Configuration Recommendations**
@@ -33,14 +43,8 @@
 * **Print Page Configuration Recommendations:**
     * **Number of Columns:** 1
     * ![](https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Restock%20List/02-Restock-List.png) **Show item prices?**
-5. Now, simply paste all the entries you have copied into the **"JellyNeo's Data"** input field, then click anywhere outside that input field. NeoBuyer+ will automatically process the data and display the results in the **"Resulting Restock List"**.
+5. Paste all the entries you have copied into the **"JellyNeo's Data"** input field, then click anywhere outside that input field. NeoBuyer+ will automatically process the data and display the results in the **"Resulting Restock List"**.
 
 **Note: Inflated items will always go first regardless of profit margin.**<br>
 
-6. Select all entries **(Ctrl + A)** and then copy them, to ultimately paste them in the **"Restock List"** input field. With that, your **"Restock List"** will automatically sync with what the AutoBuyer and AutoAttic will reference for AutoBuying.
-
-### Buttons
-
-* **Shops Directory Button:** If clicked, this button will create a new window that will redirect the user to [JellyNeo's Shop Directory](https://www.jellyneo.net/?go=shopsdirectory). In that page, you can browse JellyNeo's database to check what items specific shops stock. This is useful for restock list creation.
-* **List Generator Button:**
-
+6. Select all entries **(Ctrl + A)**. Then, copy this data and paste it into the **"Restock List"** input field. With that, your **"Restock List"** will automatically sync with what the AutoBuyer and AutoAttic will reference for AutoBuying.
