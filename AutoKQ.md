@@ -14,6 +14,36 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoKQ/01-AutoKQ.png"/></p>
 
+* **Enable Neon for Shop Wizard:**
+
+* **Maximum Price to Insta-Buy an Item:**
+
+* **Maximum amount of NeoPoints to Spend on a Single Item:**
+
+* **Minimum Wait Time if Shop Wizard Banned:**
+
+* **Maximum Wait Time if Shop Wizard Banned:**
+
+* **Resubmits Per Item Approach:**
+    * **Absolute:** The AutoPricer will always press the resubmit button (X) times for AutoPricing.
+    * **Random:** The AutoPricer will generate a random number between (X) and (Y) to determine the amount of resubmits necessary for an item.
+
+* **Minimum Random Resubmits per Item:**
+
+* **Maximum Random Resubmits per Item:**
+
+* **Minimum Cooldown per Action:**
+
+* **Maximum Cooldown per Action:**
+
+* **Minimum Auto-Click 'Resubmit' Button:**
+
+* **Maximum Auto-Click 'Resubmit' Button:**
+
+* **Use a Blacklist of Items to not Buy:**
+
+* **Blacklist:**
+
 ### Users Shops Settings
 
 <p align="center">
