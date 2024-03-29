@@ -77,7 +77,81 @@
 
 * **JN:** If clicked, this shortcut will create a new tab, redirecting the user to JellyNeo's database based on a specific row of the database.
 
-## Shop Stock's Options
+## AutoPricer Settings
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoPricer/03-AutoPricer.png"/>
+</p>
+
+* **Enable Turbo Mode:** Turbo mode enables the AutoPricer to skip multiple wait times that mimick human behavior more closely.
+
+* **Enable Neon for Shop Wizard:** This feature combines Neopets Shop Wizard's searches into a single page.
+
+* **Pricing Type:** Select an algorithm that matches the pricing style you want for your shop. This is designed to mimic human pricing in the player's shop.
+
+    * **Percentage:** The AutoPricer will subtract the price by a certain percentage (X%) from the lowest price found in the Shop Wizard.
+
+    * **Absolute:**: The AutoPricer will subtract a specific amount (X) from the lowest price found in the Shop Wizard.
+
+    * **Random:**: The AutoPricer will randomly choose to subtract either a percentage (X%) or a specific amount (X) from the lowest price found in the Shop Wizard.
+
+* **Random Pricing Percentages:** If enabled, the AutoPricer will subtract a random percentage to price the items in your shop. This percentage will be between a minimum and maximum number.
+
+* **Percentage Pricing Algorithm Type:** Choose how you want to format your shop's prices:
+
+    * **Zeroes:** Prices end with zeroes; Lowest price XX,290 becomes XX,000.
+
+    * **Nines:** Prices end with nines; Lowest price XX,290 becomes XX,999.
+
+    * **Unchanged:** Prices stay the same, minus X%; Lowest Price = Price - Price Percentage.
+
+    * **Random:** Prices formatted randomly using the above methods.
+
+* **Fixed Pricing Percentage:** The percentage subtracted from the item's lowest price. This option is only visible when the "Random Pricing Percentages" is disabled.
+
+* **Minimum Pricing Percentage:** The minimum random percentage range subtracted from the item's lowest price. This option is only visible when the "Random Pricing Percentages" is enabled.
+
+* **Maximum Pricing Percentage:** The maximum random percentage range subtracted from the item's lowest price. This option is only visible when the "Random Pricing Percentages" is enabled.
+
+* **Absolute Pricing Algorithm Type:** Choose how you want to format your shop's prices:
+
+    * **True Absolute:** Subtract a fixed amount from the lowest Shop Wizard price; Lowest Price = Price - X.
+
+    * **Random Absolute:** Subtract a randomly chosen amount from a range of numbers from the lowest Shop Wizard price; Lowest Price = Price - (Random X).
+
+    * **Random:** Prices formatted randomly using the above methods.
+
+* **Fixed Neopoint Pricing Subtraction:** The fixed amount subtracted from the item's lowest price. This option is only visible when the "Absolute Pricing Algorithm Type" equal to "True Absolute" or "Random".
+
+* **Minimum Neopoint Pricing Subtraction:** The minimum fixed random amount range subtracted from the item's lowest price. This option is only visible when the "Absolute Pricing Algorithm Type" equal to "Random Absolute" or "Random".
+
+* **Maximum Neopoint Pricing Subtraction:** The maximum fixed random amount range subtracted from the item's lowest price. This option is only visible when the "Absolute Pricing Algorithm Type" equal to "Random Absolute" or "Random".
+
+## Shop Wizard Settings
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoPricer/04-AutoPricer.png"/>
+</p>
+
+## AutoPricer Settings
+
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
+</p>
+
+## AutoPricer Settings
+
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
+</p>
+
+## AutoPricer Settings
+
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
+</p>
+
+## AutoPricer Settings
 
 <p align="center">
   <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
