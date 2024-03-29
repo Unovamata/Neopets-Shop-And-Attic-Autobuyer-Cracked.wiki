@@ -133,6 +133,38 @@
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoPricer/04-AutoPricer.png"/>
 </p>
 
+* **Check if Shop Owners are Frozen:** If enabled, this feature ensures that when AutoPricing, the AutoPricer will select a user actively playing the game, resulting in more competitive pricing. This is particularly beneficial because frozen shops often contain stock with outdated prices, leading to potential profit loss.
+
+* **Minimum Wait Time if Shop Wizard Banned:** Minimum wait time in milliseconds added to the Shop Wizard Ban time. If you were banned for 30 minutes, this time will be added to the AutoPricer's wait duration before it resumes AutoPricing.
+
+* **Maximum Wait Time if Shop Wizard Banned:** Maximum wait time in milliseconds added to the Shop Wizard Ban time. If you were banned for 30 minutes, this time will be added to the AutoPricer's wait duration before it resumes AutoPricing.
+
+* **Minimum Wait Cooldown per Refresh:** Minimum wait time in milliseconds between refreshes every time the AutoPricer navigates to the Shop Wizard page.
+
+* **Maximum Wait Cooldown per Refresh:** Maximum wait time in milliseconds between refreshes every time the AutoPricer navigates to the Shop Wizard page.
+
+* **Resubmits Per Item Approach:** Select an algorithm that will handle the amount of resubmits sent to Neopets' servers.
+    * Absolute: The AutoPricer will always press the resubmit button (X) times for AutoPricing.
+    * Random: The AutoPricer will generate a random number between (X) and (Y) to determine the amount of resubmits necessary for an item.
+
+* **Minimum Random Resubmits per Item:** The minimum amount of resubmits an item will be put through in the Shop Wizard while AutoPricing.
+
+* **Maximum Random Resubmits per Item:** The maximum amount of resubmits an item will be put through in the Shop Wizard while AutoPricing.
+
+* **Absolute AutoPricer Resubmits per Item:** The amount of times the AutoPricer process must press the "Resubmit" button.
+
+* **Minimum Auto-Click 'Resubmit' Button:** Minimum wait time in milliseconds between "Resubmit" button clicks.
+
+* **Maximum Auto-Click 'Resubmit' Button:** Maximum wait time in milliseconds between "Resubmit" button clicks.
+
+* **Minimum Auto-Click 'New Search' Button:** Minimum wait time in milliseconds to start a "New Search" after the pricing actions are complete.
+
+* **Maximum Auto-Click 'New Search' Button:** Maximum Auto-Click 'New Search' Button
+
+* **Use a Blacklist of Items to not AutoPrice:** This blacklist skips items with names that match the entries in the list. This is helpful for avoiding incorrect pricing of items with similar names to others.
+
+* **Blacklist:** The list used to not AutoPrice items with the Shop Wizard. Enter one item per line. Its order is not relevant.
+
 ## AutoPricer Settings
 
 <p align="center">
