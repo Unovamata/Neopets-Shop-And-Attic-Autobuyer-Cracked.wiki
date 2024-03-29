@@ -85,7 +85,7 @@ The AutoAttic process keeps track of 3 constants: **Price, Value, and Profit.**
 
 If enabled, the AutoAttic process will target items exclusively based on its item database and its preset settings. More on this setting later.
 
-* **AutoAttic Restock List:** With the Restocking List method, this setting will dictate the items and the priority the extension will give a potential item in stock. The restocking list must be ordered from most profitable to least profitable. You can group by store. Restocking lists need to be updated manually over time. You can use the "Restock List" generator inside the "Tools" menu to create custom lists automatically.
+* **AutoAttic Restock List:** With the Restocking List method, this setting will dictate the items and the priority the extension will give a potential item in stock. The restocking list must be ordered from most profitable to least profitable. You can group by store. Restocking lists need to be updated manually over time. You can use the "[Restock List Generator](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Restock-List-Generator)" inside the "Tools" menu to create custom lists automatically.
 
 ### Database Functionalities
 
