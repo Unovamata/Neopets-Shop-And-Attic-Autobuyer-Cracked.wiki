@@ -13,7 +13,7 @@ The AutoBuyer page is the most relevant interface in the entire extension, allow
 
 Please research accurate times before adjusting any option on this interface. **You could get frozen if you input an incorrect or inconsistent time based on legitimate human restocking activities.**
 
-> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Autobuyer's times if you lose out on too many items, but use the tool responsibly.
+> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
 
 ## Enabling the AutoBuyer
 
