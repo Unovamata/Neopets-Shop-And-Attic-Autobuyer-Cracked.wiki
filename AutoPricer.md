@@ -9,7 +9,7 @@
 
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Autobuyer's times if you lose out on too many items, but use the tool responsibly.
 
-## AutoPricer Menus & Options
+## AutoPricer Submenus
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoPricer/01-AutoPricer.png"/>
@@ -21,4 +21,20 @@
 
 * **Options:** If clicked, the extension displays all the options that involve the AutoPricing process.
 
-* **Analytics:** If clicked, the extension will parse Neopets' "Sales History" data and create a monthly profitability timeline to compare profit margins throughout time.
+* **Analytics:** If clicked, the extension will parse Neopets' "Sales History" data and create a monthly profitability timeline to compare profit margins throughout time along other charts.
+
+## Shop Stock's Options
+
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
+</p>
+
+### AutoPricer Controllers
+
+* **Load Shop Inventory:** If clicked, the extension will open a window and redirect the user to the user's "Shop Stock" page. Furthermore, the extension will parse and load all the user's stock into the extension for later processing.
+
+* **Start AutoPricing:** If clicked, the AutoPricer process starts, and the extension will open a window and redirect the user to the Shop Wizard page, where the AutoPricer process will read and parse the data found by the Shop Wizard. Whenever this process is active, the extension hides the options "Load Shop Inventory" and "Submit Prices," as these features can generate conflicts while pricing the user's shop.
+
+* **Cancel AutoPricer:** If clicked, the extension cancels the AutoPricer process if active.
+
+* **Submit Prices:** If clicked, the extension will open a window and redirect the user to its Shop Stock page. After that, the extension will automatically type and price the data parsed in the stages before submission. If enabled, the AutoPricer will submit the user's PIN. If your Neopets account possesses a PIN, provide this information to the extension if possible.
