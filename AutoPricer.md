@@ -165,29 +165,58 @@
 
 * **Blacklist:** The list used to not AutoPrice items with the Shop Wizard. Enter one item per line. Its order is not relevant.
 
-## AutoPricer Settings
+## Shop Stock Page Settings
 
 <p align="center">
-  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/05-AutoPricer.png"/>
 </p>
 
-## AutoPricer Settings
+* **Submit Prices Automatically After AutoPricing Stock:** If you enable this option, the AutoPricing process will submit automatically all the stock prices to the player's shop after a certain cooldown.
+
+* **Import Shop Sales History for Analyitics Processing:** If you enable this option, the AutoPricing process will extract automatically all your Sales History data. This is useful to visually quantify the performance of the AutoBuyer throughout time.
+    * This process runs every time you load your shop inventory if activated.
+    * If you utilize the AutoBuyer process across multiple accounts, the analytics results will merge if you use this specific instance of the extension.
+    * Your sales history remains stored in the extension even if you delete it from Neopets' servers.
+    * You can delete your sales history in the Analytics tab by selecting "Delete Shop History Data."
+    * Your sales history will not be exported to your configuration preset if you do not want to. This can be configured in the "Export Configuration Presets" menu.
+
+* **Minimum Shop Page Navigation Time:** Minimum wait time in milliseconds the AutoPricer navigates to the Player's Shop page for automatic price submission. This option is only visible when the "Turbo Mode" is disabled.
+
+* **Maximum Shop Page Navigation Time:** Maximum wait time in milliseconds the AutoPricer navigates to the Player's Shop page for automatic price submission. This option is only visible when the "Turbo Mode" is disabled.
+
+* **Minimum Cooldown After Pricing Item:** Minimum wait time in milliseconds after pricing an item in the Shop.
+
+* **Maximum Cooldown After Pricing Item:** Maximum wait time in milliseconds after pricing an item in the Shop.
+
+* **Minimum Price Input Box Search Time:** Minimum wait time in milliseconds for the AutoPricer to find the price input box in the page. This option is only visible when the "Turbo Mode" is disabled.
+
+* **Maximum Price Input Box Search Time:** Maximum wait time in milliseconds for the AutoPricer to find the price input box per item to price. This option is only visible when the "Turbo Mode" is disabled.
+
+* **Minimum Auto-Click Update Button Cooldown:** Minimum wait time in milliseconds after pricing all the items and then clicking the "Update" button.
+
+* **Maximum Auto-Click Update Button Cooldown:** Maximum wait time in milliseconds after pricing all the items and then clicking the "Update" button.
+
+## Security Settings
 
 <p align="center">
-  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoPricer/06-AutoPricer.png"/>
 </p>
 
-## AutoPricer Settings
+* **Attempt to Refresh Through Page Load Failures:** If Neopets' servers reject a request and the page fails to load, this feature will automatically refresh the page after a few seconds.
 
-<p align="center">
-  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
-</p>
+* **Minimum Typing Speed Cooldown:** Minimum wait time in milliseconds per character typed. This setting mimicks human-like typing.
 
-## AutoPricer Settings
+* **Maximum Typing Speed Cooldown:** Maximum wait time in milliseconds per character typed. This setting mimicks human-like typing.
 
-<p align="center">
-  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
-</p>
+* **Auto-Enter Neopets PIN:** If enabled, the bot will automatically enter your PIN when updating prices in all the pages of your shop.
+    * The entered information will never be stored elsewhere.
+    * The extension will never steal your credentials, you can be assured of that.
+
+* **Neopets Security PIN:** Your Neopets PIN. This option is only visible when the "Auto-Enter Neopets PIN" option is enabled.
+
+* **Minimum Cooldown After Typing the PIN Before Clicking the "Update" button:** This option simulates the total time taken for human-like pricing, this cooldown allows for the extension to wait a set amount of time before updating the user's prices to simulate the action of manual shop pricing.
+
+* **Maximum Cooldown After Typing the PIN Before Clicking the "Update" button:** This option simulates the total time taken for human-like pricing, this cooldown allows for the extension to wait a set amount of time before updating the user's prices to simulate the action of manual shop pricing.
 
 ## AutoPricer's Analytics
 
