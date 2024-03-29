@@ -41,4 +41,4 @@ When updating the extension, never delete the files in NeoBuyer+'s folder. **Alw
 
 * **Export Settings Preset:** If clicked, this button will dump all your current settings, encrypt them, and save them in a file. This feature is a savepoint for your extension's configuration.
 
-* **Load Settings Preset:** If clicked, this button will load all your dumped settings, decrypt them, and load them in the extension.
+* **Load Settings Preset:** If clicked, this button will open a file selection window. Within that window, select a NeoBuyer+ compatible save file to load all your dumped settings, decrypt them, and inject them into the extension.
