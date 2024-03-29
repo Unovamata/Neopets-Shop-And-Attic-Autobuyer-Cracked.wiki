@@ -38,3 +38,23 @@
 * **Cancel AutoPricer:** If clicked, the extension cancels the AutoPricer process if active.
 
 * **Submit Prices:** If clicked, the extension will open a window and redirect the user to its Shop Stock page. After that, the extension will automatically type and price the data parsed in the stages before submission. If enabled, the AutoPricer will submit the user's PIN. If your Neopets account possesses a PIN, provide this information to the extension if possible.
+
+### Check Items
+
+* **Check All:**
+
+* **Check Priced:**
+
+* **Check Unpriced:**
+
+* **Check Updated:**
+
+### Uncheck Items
+
+* **Uncheck All:**
+
+* **Uncheck Priced:**
+
+* **Uncheck Unpriced:**
+
+* **Uncheck Updated:**
