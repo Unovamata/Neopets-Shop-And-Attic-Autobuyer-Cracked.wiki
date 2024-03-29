@@ -58,3 +58,21 @@
 * **Uncheck Unpriced:** Unchecks all **unpriced** items for AutoPricing. When unchecked, the items' rows turn either white or gray.
 
 * **Uncheck Updated:** Unchecks all **updated** items during the last AutoPricing session. For example, if you priced a Negg in your last session while all other items in your Shop Stock are **checked**, the extension will uncheck the Negg only, as it was the only item in the AutoPricing batch. When unchecked, the items' rows turn either white or gray.
+
+## Shop Inventory
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoPricer/02-AutoPricer.png"/>
+</p>
+
+* **ID:** This entry equates to the item's index in the local Shop Inventory database of the extension. NeoBuyer+ utilizes this value to call the message into the AutoPricer process. Do not modify these values.
+
+* **Name:** The item name of the object to price.
+
+* **Stock:** The number of items of the same class in stock in the user's Shop Stock.
+
+* **Price:** This field refers to the current price of a specific item in the user's Shop Stock or the price parsed by the AutoPricer process while using the Shop Wizard.
+
+* **Should be Priced?:** Specifies to the AutoPricer process whether the item should be AutoPriced. This checkbox can change values while AutoPricing to modify the AutoPricer's behavior while running the script.
+
+* **JN:** If clicked, this shortcut will create a new tab, redirecting the user to JellyNeo's database based on a specific row of the database.
