@@ -29,6 +29,11 @@
     * **Suggestions:** When clicked, a window will appear, redirecting the user to GitHub's Feature Request forum of the repository.
     * **Credits:** When clicked, a window will appear, redirecting the user to a list of contributions to the extension on the GitHub User Manual page.
 
+* **Mail:** This menu delivers updates on the extension's continuous development while sending to all NeoBuyer+ users alerts, news, changes to Neopets' policies, and important reminders. Please read these messages promptly since they contain vital information about the extension. Whenever you receive a new email from the developers of NeoBuyer+, you will visualize a red dot at the top of the "Mail" toolbar icon.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Toolbar/04-Toolbar.png"/></p>
+
+
 ## Toolbar Buttons
 <p align="center">
   <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/Toolbar/02-Toolbar.png?raw=true"/></p>
