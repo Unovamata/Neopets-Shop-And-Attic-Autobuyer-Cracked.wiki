@@ -10,7 +10,7 @@ Remember to back up your settings frequently. Since NeoBuyer+ updates often, som
 
 When updating the extension, never delete the files in NeoBuyer+'s folder. **Always replace the extension's files while creating multiple backups to keep your information intact through installs.**
 
-> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Autobuyer's times if you lose out on too many items, but use the tool responsibly.
+> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
 
 ## Preset Export Settings
 
