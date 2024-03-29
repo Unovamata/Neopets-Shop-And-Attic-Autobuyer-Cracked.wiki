@@ -41,20 +41,20 @@
 
 ### Check Items
 
-* **Check All:**
+* **Check All:** Checks all items for AutoPricing. When checked, the items' rows turn green.
 
-* **Check Priced:**
+* **Check Priced:** Checks all **priced** items for AutoPricing. When checked, the items' rows turn green.
 
-* **Check Unpriced:**
+* **Check Unpriced:** Checks all **unpriced** items for AutoPricing. When checked, the items' rows turn green.
 
-* **Check Updated:**
+* **Check Updated:** Checks all **updated** items during the last AutoPricing session. For example, if you priced a Negg in your last session while all other items in your Shop Stock are **unchecked**, the extension will check the Negg only, as it was the only item in the AutoPricing batch. When checked, the items' rows turn green.
 
 ### Uncheck Items
 
-* **Uncheck All:**
+* **Uncheck All:** Unchecks all items for AutoPricing. When unchecked, the items' rows turn either white or gray.
 
-* **Uncheck Priced:**
+* **Uncheck Priced:** Unchecks all **priced** items for AutoPricing. When unchecked, the items' rows turn either white or gray.
 
-* **Uncheck Unpriced:**
+* **Uncheck Unpriced:** Unchecks all **unpriced** items for AutoPricing. When unchecked, the items' rows turn either white or gray.
 
-* **Uncheck Updated:**
+* **Uncheck Updated:** Unchecks all **updated** items during the last AutoPricing session. For example, if you priced a Negg in your last session while all other items in your Shop Stock are **checked**, the extension will uncheck the Negg only, as it was the only item in the AutoPricing batch. When unchecked, the items' rows turn either white or gray.
