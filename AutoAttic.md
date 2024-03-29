@@ -14,7 +14,7 @@ The AutoAttic page possesses its own Restocking List. If you use the list featur
 Please research “Last Restock Times” to configure the AutoAttic process. Although the AutoAttic system can correct itself if more recent “Last Restock Times” arise, it is essential to note that this change is necessary for AutoAttic to purchase items optimally. You can navigate to the “[Attic Antics](https://www.neopets.com/neoboards/boardlist.phtml?board=23)” boards where most other users post their “Last Restock Time.”
 
 
-> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Extension's times if you lose out on too many items, but use the tool responsibly.
+> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
 
 ## Enabling the AutoAttic Process
 
