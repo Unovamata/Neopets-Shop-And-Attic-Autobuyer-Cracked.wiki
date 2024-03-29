@@ -76,3 +76,19 @@
 * **Should be Priced?:** Specifies to the AutoPricer process whether the item should be AutoPriced. This checkbox can change values while AutoPricing to modify the AutoPricer's behavior while running the script.
 
 * **JN:** If clicked, this shortcut will create a new tab, redirecting the user to JellyNeo's database based on a specific row of the database.
+
+## Shop Stock's Options
+
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/blob/main/Autobuyer/Wiki/AutoPricer/07-AutoPricer.png"/>
+</p>
+
+## AutoPricer's Analytics
+
+* **User's Shop Monthly Profits:** A monthly timeline of the user's "Sales History" data to compare profit margins throughout time.
+
+* **Most Profitable Items Sold:** A ranking of the most profitable items sold in the user's shop.
+
+* **Most Commonly Sold Items:** A ranking of the most commonly stocked and sold items in the user's shop.
+
+* **Top Recurring Buyers:** A ranking of the most recurring buyers to the user's shop.
