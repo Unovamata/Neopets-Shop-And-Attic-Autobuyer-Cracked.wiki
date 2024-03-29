@@ -12,14 +12,20 @@
 ### Shop Wizard Settings
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/b2ab6dbbb2966c1aa667c781824133978814f48b/Autobuyer/Wiki/AutoKQ/01-AutoKQ.png"/></p>
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoKQ/01-AutoKQ.png"/></p>
 
 ### Users Shops Settings
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoKQ/04-AutoKQ.png"/></p>
 
 * **Remove Shop Layouts:** If enabled, the extension will remove ANY HTML or CSS layout changes on shop pages. This feature helps the AutoKQ process consistency. **However, this will affect all users' shops, including yours, regardless of whether the AutoKQ process is active.** This change is only visual, as it changes the structure of shop pages.
 
 
 ### Security Settings
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoKQ/05-AutoKQ.png"/></p>
 
 * **Refresh Through Page Load Failures:** If Neopets' servers reject a request and the page fails to load, this feature will automatically refresh the page after a few seconds.
 
@@ -29,18 +35,18 @@
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoKQ/03-AutoKQ.png"/></p>
 
 ### Buttons
-* **First Button:** If clicked, this button will make the table jump to the first page of the database entries.
-* **Previous Button:** If clicked, this button will load the previous page of the database entries.
-* **Next Button:** If clicked, this button will load the next page of the database entries.
-* **Last Button:** If clicked, this button will make the table jump to the last page of the database entries.
+* **First Button:** If clicked, this button will make the table jump to the first page of the log entries.
+* **Previous Button:** If clicked, this button will load the previous page of the log entries.
+* **Next Button:** If clicked, this button will load the next page of the log entries.
+* **Last Button:** If clicked, this button will make the table jump to the last page of the log entries.
 
-### Database Elements
-* **Account:**
-* **Date & Time:**
-* **Pet Name:**
-* **Prize:** 
-* **Type:** 
-* **JN:** 
+### Log Elements
+* **Account:** The account where the AutoKQ Process ran.
+* **Date & Time:** The quest's acceptance and completion date.
+* **Pet Name:** The Pet that benefited from the Kitchen Quest. This field only appears for stat prizes.
+* **Prize:** The name of the prize acquired.
+* **Type:** Only 3 prize types exist in Kitchen Quests: Stats, Items, or Neopoints.
+* **JN:** If the prize was an item, this field will include a link to the JellyNeo database.
 
 ## AutoKQ Analytics
 
