@@ -2,7 +2,7 @@
 
 <br><p align="center">
 <b style="font-size:100px;">🔵🔵🔵 Images, Options, & Descriptions Subject to Change 🔵🔵🔵</b>
-</p>
+</p><br>
 
 The extension supports the saving and loading settings presets to configure multiple instances without manually adjusting NeoBuyer+. With the sliders present on the export and import page, you can decide what information to wipe from your exported save file without affecting NeoBuyer+'s configuration in the process. **You can also share your settings with other users if you want.**
 
