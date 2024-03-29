@@ -31,11 +31,11 @@ Please consider starring the project on its official GitHub page. Your support w
 * [Auto Almost Abandoned Attic Buyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoAttic)
 
 ## NeoBuyer+ Auto Shop Wizard
-* [Auto Shop Pricer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
-* [Auto Kitchen Quest Solver](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [Auto Shop Pricer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoPricer)
+* [Auto Kitchen Quest Solver](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoKQ)
 
 ## NeoBuyer+ Mail
-* [NeoBuyer+ Mail Inbox](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [NeoBuyer+ Mail Inbox](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Mail)
 
 ## NeoBuyer+ Tools
 * [Purchase History](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/History)
