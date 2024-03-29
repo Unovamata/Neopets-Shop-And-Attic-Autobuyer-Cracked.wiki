@@ -33,5 +33,6 @@
 
 ## Config Preset Buttons
 
-**Export Settings Preset:** If clicked, this button will dump all your current settings, encrypt them, and save them in a file. This feature is a savepoint for your extension's configuration.
-**Load Settings Preset:** If clicked, this button will load all your dumped settings, decrypt them, and load them in the extension.
+* **Export Settings Preset:** If clicked, this button will dump all your current settings, encrypt them, and save them in a file. This feature is a savepoint for your extension's configuration.
+
+* **Load Settings Preset:** If clicked, this button will load all your dumped settings, decrypt them, and load them in the extension.
