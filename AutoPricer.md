@@ -59,7 +59,7 @@
 
 * **Uncheck Updated:** Unchecks all **updated** items during the last AutoPricing session. For example, if you priced a Negg in your last session while all other items in your Shop Stock are **checked**, the extension will uncheck the Negg only, as it was the only item in the AutoPricing batch. When unchecked, the items' rows turn either white or gray.
 
-## Shop Inventory
+### Shop Inventory
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoPricer/02-AutoPricer.png"/>
