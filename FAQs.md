@@ -1,6 +1,5 @@
 # NeoBuyer+ FAQs
-> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Extension's times if you lose out on too many items, but use the tool responsibly.
-The database interface separates into pages because of the sheer volume of items in the Neopia. Thankfully, you can navigate this database if needed.
+> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
 
 # 1. For questions not listed below:
  [Create an issue in the NeoBuyer+'s issue page.](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/issues) If it is a pertinent issue, the information provided will either be considered for fixing or implemented in this FAQ list.
