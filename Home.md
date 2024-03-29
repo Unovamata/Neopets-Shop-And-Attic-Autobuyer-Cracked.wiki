@@ -48,4 +48,4 @@ Please consider starring the project on its official GitHub page. Your support w
 * [Credits](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Credits)
 
 ### NeoBuyer+ Export & Load Configuration Presets
-* [Export & Load Presets](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer-Page)
+* [Editing Export & Load Settings Presets](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Export-&-Load-Settings-Presets)
