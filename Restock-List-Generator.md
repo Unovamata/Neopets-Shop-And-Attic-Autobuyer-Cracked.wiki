@@ -51,7 +51,7 @@
 
 4. Select all the items filtered by the database, including images and prices **OR** click the ![](https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/1d73c4c8587700b19f111157e104a5037a9c4f9f/Autobuyer/Wiki/Restock%20List/03-Restock-List.png) button at the top-right section of the database page. Copy all entries found.<br>
 
-    4.1. If you decide to utilize the Print page approach, set the following options as follows:
+    4.1. If you decide to utilize the Print page approach, set the following options as follows:<br>
     4.2. **Print Page Configuration Recommendations:**
     * **Number of Columns:** 1
     * ![](https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Restock%20List/02-Restock-List.png) **Show item prices?**
