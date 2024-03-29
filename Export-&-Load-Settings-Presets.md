@@ -4,6 +4,12 @@
 <b style="font-size:100px;">🔵🔵🔵 Images, Options, & Descriptions Subject to Change 🔵🔵🔵</b>
 </p>
 
+The extension supports the saving and loading settings presets to configure multiple instances without manually adjusting NeoBuyer+. With the sliders present on the export and import page, you can decide what information to wipe from your exported save file without affecting NeoBuyer+'s configuration in the process. **You can also share your settings with other users if you want.**
+
+Remember to back up your settings frequently. Since NeoBuyer+ updates often, some users lost their old presets because of this reason. 
+
+When updating the extension, never delete the files in NeoBuyer+'s folder. **Always replace the extension's files while creating multiple backups to keep your information intact through installs.**
+
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the Autobuyer's times if you lose out on too many items, but use the tool responsibly.
 
 ## Preset Export Settings
