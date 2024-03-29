@@ -10,6 +10,8 @@ Please read these messages promptly since they contain vital information about t
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/Toolbar/04-Toolbar.png"/></p>
 
+> **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
+
 ## NeoBuyer+ Mail Inbox
 
 <p align="center">
