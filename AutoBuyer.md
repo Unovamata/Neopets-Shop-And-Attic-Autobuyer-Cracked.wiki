@@ -123,8 +123,7 @@ If enabled, the AutoBuyer process will target items exclusively based on its ite
 <p align="center"><b>Output Haggle = Rounded(Asking Price + (Asking Price<sup>Z</sup>)).<br>
 Where Z is equal to a random number between X & Y (Exclusive).</b></p>
 
-This is a very complex system, modifying the default multipliers can generate unexpected haggles, losing out on items. 
-<br>**Do not change these values unless you know what you are doing.**
+<p align="center"><b>This is a very complex system, modifying the default multipliers can generate unexpected haggles, losing out on items. Do not change these values unless you know what you are doing.</b></p>
 
 * **Minimum Haggle Power:** The minimum number to power the Asking Price to, in decimals.
 
