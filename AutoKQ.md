@@ -14,35 +14,35 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoKQ/01-AutoKQ.png"/></p>
 
-* **Enable Neon for Shop Wizard:**
+* **Enable Neon for Shop Wizard:** This feature combines Neopets Shop Wizard's searches into a single page.
 
-* **Maximum Price to Insta-Buy an Item:**
+* **Maximum Price to Insta-Buy an Item:** When the price of an item falls below this specified amount in a user's shop, the AutoKQ process will purchase that item without any further searches, minimizing the risk of Shop Wizard bans. If the AutoKQ process cannot find a price below this threshold, it will continue searching until an item's price is less than the specified amount or the number of resubmits per item has been reached. The SW AutoBuyer will always buy the cheapest item out of all searches. **If you want to disable this feature, set this value to 0.**
 
-* **Maximum amount of NeoPoints to Spend on a Single Item:**
+* **Maximum amount of NeoPoints to Spend on a Single Item:** This feature caps the amount of Neopoints spent on a single quest item. For example, the AutoKQ system will not immediately purchase an item priced at 999K Neopoints if that is the only result found while using the Shop Wizard. Instead, it will refresh the page to encounter lower prices.
 
-* **Minimum Wait Time if Shop Wizard Banned:**
+* **Minimum Wait Time if Shop Wizard Banned:** Minimum wait time in milliseconds added to the Shop Wizard Ban time. If you were banned for 30 minutes, this time will be added to the AutoKQ's process wait duration before it resumes auto-pricing.
 
-* **Maximum Wait Time if Shop Wizard Banned:**
+* **Maximum Wait Time if Shop Wizard Banned:** Maximum wait time in milliseconds added to the Shop Wizard Ban time. If you were banned for 30 minutes, this time will be added to the AutoKQ's process wait duration before it resumes auto-pricing.
 
 * **Resubmits Per Item Approach:**
     * **Absolute:** The AutoPricer will always press the resubmit button (X) times for AutoPricing.
     * **Random:** The AutoPricer will generate a random number between (X) and (Y) to determine the amount of resubmits necessary for an item.
 
-* **Minimum Random Resubmits per Item:**
+* **Minimum Random Resubmits per Item:** The minimum amount of resubmits an item will be put through in the Shop Wizard while the AutoKQ process is active.
 
-* **Maximum Random Resubmits per Item:**
+* **Maximum Random Resubmits per Item:** The maximum amount of resubmits an item will be put through in the Shop Wizard while the AutoKQ process is active.
 
-* **Minimum Cooldown per Action:**
+* **Minimum Cooldown per Action:** Minimum wait time in milliseconds between actions on the Shop Wizard page, including navigating to the Shop Wizard page to search for a new item, pressing the resubmit button, the cooldown before navigating to a user's page to purchase an item, etcetera.
 
-* **Maximum Cooldown per Action:**
+* **Maximum Cooldown per Action:** Maximum wait time in milliseconds between actions in the Shop Wizard page.
 
-* **Minimum Auto-Click 'Resubmit' Button:**
+* **Minimum Auto-Click 'Resubmit' Button:** Minimum wait time in milliseconds between "Resubmit" button clicks.
 
-* **Maximum Auto-Click 'Resubmit' Button:**
+* **Maximum Auto-Click 'Resubmit' Button:** Maximum wait time in milliseconds between "Resubmit" button clicks.
 
-* **Use a Blacklist of Items to not Buy:**
+* **Use a Blacklist of Items to not Buy:** Sometimes, Kitchen Quests will ask for absurdly expensive items. This setting allows you to skip quests automatically. However, you must wait until the current quest expires to start the next one.
 
-* **Blacklist:**
+* **Blacklist:** The list used to not buy items from the Shop Wizard. Enter one item per line. Its order is not relevant.
 
 ### Users Shops Settings
 
