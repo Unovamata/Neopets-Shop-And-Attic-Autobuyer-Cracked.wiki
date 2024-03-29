@@ -39,7 +39,7 @@
 
 2. Choose a shop to create a Restock List for. Then, find and click the **"![](https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/src/options/Tools/db.png)"** icon below to the selected shop to browse the possible items stocked in said shop.
 
-3. After the page loads, use the search filters to adjust the parameters based on your needs:
+3. After the page loads, use the search filters to adjust the parameters based on your needs:<br>
     3.1. **Database Page Configuration Recommendations**
     * **Rarity:** 1 to 100
     * **Price Range:** [Minimum NP Profit] to [Blank]
