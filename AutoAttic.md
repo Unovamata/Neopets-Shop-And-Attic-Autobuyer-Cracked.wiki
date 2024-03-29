@@ -38,7 +38,6 @@ Please research “Last Restock Times” to configure the AutoAttic process. Alt
 * **Last Restock Time:** This is the last known restock time for the attic in Neopian Standard Time (NST). Visit the Attic Antics Neoboard to find this timestamp. This helps the AutoAttic process refresh more strategically, reducing refresh bans.
 
 * **Next Refresh Start Time Window & Next Refresh End Time Window:** This option displays the next speculated start and end windows for the Almost Abandoned Attic to stock. This value is read-only and is related to your "Last Restock Time."
-
 **These times may go out of sync if 1 of 3 scenarios occur:**
 * You have not restocked in the Almost Abandoned Attic recently.<br>
 * Your Last Restock Time is incorrect.<br>
@@ -53,6 +52,7 @@ Please research “Last Restock Times” to configure the AutoAttic process. Alt
 **If unsure, leave the default value [0,23] to run the AutoAttic process anytime you browse a main shop.**
 
 * **Minimum Refresh Interval:** Minimum time in milliseconds between refreshes if time is within the Attic possible restock window.
+
 * **Maximum Refresh Interval:** Maximum time in milliseconds between refreshes if time is within the Attic possible restock window.
 
 ## Auto-Task Settings
@@ -61,9 +61,13 @@ Please research “Last Restock Times” to configure the AutoAttic process. Alt
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoAttic/03-AutoAttic-Settings.png"/></p>
 
 * **Auto-Click Items in the Almost Abandoned Attic:** This option allows the AutoAttic to automatically click items in shop stocks if said items are either present in the Restocking List or the Item Database.
+
 * **Minimum Item Buy Time:** Minimum buy speed in milliseconds to acquire an item.
+
 * **Maximum Item Buy Time:** Minimum buy speed in milliseconds to acquire an item.
+
 * **Go for 2nd Best Item:** This setting is better suited for slower internet connections. Instead of aiming for the best item in stock, the AutoAttic process prioritizes the second-best item for a better chance of success. If enabled, the AutoAttic process will still buy the sole worthwhile item if only one is available for purchase.
+
 * **Refresh Through Page Load Failures:** If Neopets' servers reject a request and the page fails to load, this feature will automatically refresh the page after a few seconds.
 
 ## Store & Inventory Settings
@@ -89,11 +93,16 @@ If enabled, the AutoAttic process will target items exclusively based on its ite
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/08-AutoBuyer-Settings.png"/></p>
 
 * **Minimum Profit to Click Item:** The AutoAttic process will only buy an item if its **Profit Margin** surpasses the amount inputted in this field. This setting only applies while using the item database.
+
 * **Minimum Profit Percentage to Click Item:** The AutoAttic process will buy an item only if its Profit Percentage is greater than the amount provided. This setting only applies while using the item database. We recommend only using the "Minimum Profit to Click Item." Use decimal numbers only. 
 **For Example: 0.5 (50% profitability margin).**
+
 * **Estimated Profit of Items not in Item DB:** The AutoAttic process will assume the default profit amount inputted in this field for items not found in the database. This feature can come in handy for new, unlisted items.
+
 * **Minimum Rarity to Click Profitable Items:** The AutoAttic process will only acquire items over that rarity threshold. Minimum rarity: 1. Maximum rarity: 100.
+
 * **Use a Blacklist of Items to not Purchase:** The AutoAttic process will prevent clicking on Blacklisted items, irrespective of whether those items meet the profit criteria. Blacklists override other settings, ensuring the AutoAttic process does not buy any Blacklisted items. This feature is useful for countering inaccurate or outdated price estimates in the item database.
+
 * **Blacklist:** The list used to not buy items based on the database entries. Enter one item per line, its order is not important.
 
 ## Visual Settings
@@ -102,6 +111,7 @@ If enabled, the AutoAttic process will target items exclusively based on its ite
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoAttic/06-AutoAttic-Settings.png"/></p>
 
 * **Show Status Banner:** This setting toggles the banner text shown on the shop pages.
+
 * **Highlight Desired Attic Items:** The AutoAttic process will highlight items of interest based on your configuration presets. The highest valued item in stock is highlighted in orange, while other items of interest will be highlighted in green.
 
 ## Alert Settings
@@ -110,5 +120,7 @@ If enabled, the AutoAttic process will target items exclusively based on its ite
   <img src="https://raw.githubusercontent.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/main/Autobuyer/Wiki/AutoBuyer/07-AutoBuyer-Settings.png"/></p>
 
 * **Show Chrome Notifications:** The AutoAttic process will send notifications when important events occur. For example: Purchases, Shop Clears, and More
+
 * **Change Page Information:** If enabled, the AutoAttic process will change the titles on tabs to reflect the status of the AutoAttic process.
+
 * **Sound Alerts:** If enabled, the AutoAttic process will provide audible notifications during page actions.
