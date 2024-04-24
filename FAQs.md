@@ -30,10 +30,17 @@ If you are sharing your configuration preset with someone else or in the interne
 * Check if there are any red messages.
 * Attach a screenshot with your details censored (this includes names, pets, extensions, and any other identificatory information) in the issue created.
 
-# 4. I want "X" or "Y" feature or bug fix added! Can you add it as soon as possible?
-Please head to the [Feature Suggestions](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/issues/10) page or create a new [Issue](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/issues). Sadly, I only work on NeoBuyer+ in my free time so it may take a while before I implement these sought after features.
+# 3. I want an "X" or "Y" feature or bug fix added! Can you add it as soon as possible?
+Please head to the [Feature Suggestions](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/issues/10) page or create a new [Issue](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/issues). Sadly, I only work on NeoBuyer+ in my free time. It may take a while before I implement these sought-after components.
 
-Please be patient and respectful whenever you add your grain of salt to NeoBuyer+. Every feature has to be thoroughly developed and tested so in due time you would see this being released at the best of its capacity. Thank you very much for your continuous interest and support!
+Please be patient and respectful whenever you add your grain of salt to NeoBuyer+. Every menu, script, and tool has to be thoroughly developed and tested. Remember, features will only be released when they are ready for deployment. Thank you very much for your continuous interest and support!
+
+# 4. The database has not been updated for a while, any plans on updating it soon?
+I understand the need and interest for a real-time database updated with the latest prices and released items. At the time of writing, we are developing a solution for this matter. Neopets counts over 60,000 items, and constantly updating this volume of data is a time-consuming and arduous process. 
+
+In the mean time I invite you to use the [Restock List Generator](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Restock-List-Generator) for your Restocking List necessities.
+
+This feature will be released as soon as possible. Keep in mind this is no easy task.
 
 # 3. Can I trust the extension to not compromise my security or engage in malicious activities?
 This extension does the contrary, as it gives you enough options to make the installation and its usage as silent and anonymous as possible.
