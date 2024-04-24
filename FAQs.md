@@ -17,10 +17,22 @@ Be sure to backup your data constantly. NeoBuyer+ has a configuration preset exp
 
 If you are sharing your configuration preset with someone else or in the internet please, **deactivate the red options to protect your identity** these options are marked for a reason. Head to the [Export & Load Settings Presets Wiki Page](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Export-&-Load-Settings-Presets) for more information on how to progress with this system.
 
-<p align="center">
-  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b22959ef-256a-4e96-b07c-7c5d29d899bd" />
-</p>
 
+# 2. How can I report an error I am experiencing while using the extension?
+* Make sure you have logged in to Github.
+* Head to the [Issues](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/issues) page.
+* Click on the green **"New Issue"** button at the right side of the page.
+* Try to replicate the error you are experiencing and create a thorough description of what the error is causing and what is not working correctly.
+* Now, return to the page where the error appeared.
+* Right-click anywhere on the page.
+* "Inspect Element" or use the command "Ctrl + Shift + C."
+* At the topmost position of the opened menu, click on the "Console" option.
+* Check if there are any red messages.
+* Attach a screenshot with your details censored (this includes names, pets, extensions, and any other identificatory information) in the issue created.
+
+
+
+Please consider starring the project. Your support would greatly benefit the project's continued development. NeoBuyer+ has been a product of hundreds of hours of work, and your star would be a small token of appreciation!
 
 # 2. Can I trust the extension to not compromise my security or engage in malicious activities?
 This extension does the contrary, as it gives you enough options to make the installation and its usage as silent and anonymous as possible.
