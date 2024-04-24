@@ -15,7 +15,7 @@ Be sure to backup your data constantly. NeoBuyer+ has a configuration preset exp
   <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/f6197adc-7813-4ee6-adee-a6fbe47ac365" />
 </p>
 
-If you are sharing your configuration preset with someone else or in the internet please, **deactivate the red options to protect your identity** these options are marked for a reason. Head to the [https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Export-&-Load-Settings-Presets](Export & Load Settings Presets Wiki Page) for more information on how to progress with this system.
+If you are sharing your configuration preset with someone else or in the internet please, **deactivate the red options to protect your identity** these options are marked for a reason. Head to the [Export & Load Settings Presets Wiki Page](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Export-&-Load-Settings-Presets) for more information on how to progress with this system.
 
 <p align="center">
   <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b22959ef-256a-4e96-b07c-7c5d29d899bd" />
