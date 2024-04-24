@@ -30,11 +30,7 @@ If you are sharing your configuration preset with someone else or in the interne
 * Check if there are any red messages.
 * Attach a screenshot with your details censored (this includes names, pets, extensions, and any other identificatory information) in the issue created.
 
-
-
-Please consider starring the project. Your support would greatly benefit the project's continued development. NeoBuyer+ has been a product of hundreds of hours of work, and your star would be a small token of appreciation!
-
-# 2. Can I trust the extension to not compromise my security or engage in malicious activities?
+# 3. Can I trust the extension to not compromise my security or engage in malicious activities?
 This extension does the contrary, as it gives you enough options to make the installation and its usage as silent and anonymous as possible.
 
 
@@ -43,33 +39,33 @@ Please consider starring the project. Your support would greatly benefit the pro
 
 <br>
 
-# 3. Is the extension compatible with languages other than English?
+# 4. Is the extension compatible with languages other than English?
  This extension exclusively functions in English. If you find that it consistently purchases the first item from each store or fails to buy anything at all, the issue is often due to language disparities. As items have varying names in different languages, the extension may not identify them. To ensure optimal performance, set your Neopets language preference to English.
 
 <br>
 
-# 4. How can I prevent the extension from switching between stores during refresh?
+# 5. How can I prevent the extension from switching between stores during refresh?
  If you'd like to keep multiple main shops open without any automatic switching, set your "Store numbers to cycle through when stocked" setting to [ ]. This configuration informs NeoBuyer+ not to switch stores but only to refresh the shop(s) you have open. NeoBuyer+ will maintain your preferred stores open without switching.
 
 <br>
 
-# 5. My Neopets pages are frequently freezing, loading slowly, crashing, and I'm encountering Chrome's certification error messages. What is happening?
+# 6. My Neopets pages are frequently freezing, loading slowly, crashing, and I'm encountering Chrome's certification error messages. What is happening?
  This problem is associated with Neopets' servers and not with NeoBuyer+. The increased number of online users can overload the servers, leading to errors for all users. It's important to note that this issue is affecting the entire site and is not specific to NeoBuyer+. Fortunately, NeoBuyer+ can automatically refresh pages that encounter errors, ensuring uninterrupted auto-buying.
 
 <br>
 
-# 6. What causes NeoBuyer to stall on the haggling page, resulting in an item being sold out?
+# 7. What causes NeoBuyer to stall on the haggling page, resulting in an item being sold out?
  This phenomenon is referred to as "pet lag" and is not specific to NeoBuyer+; it affects all players. Neopets experiences lag after a pet click. To delve deeper into this issue, you can explore relevant discussions on various forums.
 It is worth noting that this is not a problem that can be resolved, and in fact, addressing it would make your auto-buyer usage obvious to TNT.
 
 <br>
 
-# 7. Does the extension support Black Market Boon site event items from the Battleground of the Obelisk?
+# 8. Does the extension support Black Market Boon site event items from the Battleground of the Obelisk?
  No, the extension does not currently support these items. While support for these items may be added in a future update, for now, it's safest to assume that items exclusive to the boon are not yet supported. If you decide to purchase them, the autobuyer will still handle the process as usual, but it cannot initially detect these items for auto-clicking at the moment.
 
 <br>
 
-# 8. The extension continues to purchase unprofitable items! Can you update the item database with the most up-to-date prices?
+# 9. The extension continues to purchase unprofitable items! Can you update the item database with the most up-to-date prices?
  Sorry, please note that our item database relies on Jellyneo's pricing data. Due to frequent price fluctuations, we cannot update our database regularly to avoid straining Jellyneo's servers. To address this issue, you have the following options:
 
 1. Blacklist items you don't wish to purchase.
@@ -78,7 +74,7 @@ It is worth noting that this is not a problem that can be resolved, and in fact,
 
 <br>
 
-# 9. Is it necessary to keep the AutoBuyer actively running in the foreground, or is it possible to have the tab running in the background?
+# 10. Is it necessary to keep the AutoBuyer actively running in the foreground, or is it possible to have the tab running in the background?
  You can maintain the tab in the background; however, it's essential to be aware that Chrome may limit the performance of background tab execution. For optimal performance, especially when restocking in primary shops, it's advisable to keep the tab in focus on your computer.
 A practical approach is to have one tab open for main shops and another for the attic. You can then split your screen between them, ensuring that neither is affected by Chrome's performance throttling.
 
@@ -86,7 +82,7 @@ A practical approach is to have one tab open for main shops and another for the 
 
 <br>
 
-# 10. What are the most optimal settings?
+# 11. What are the most optimal settings?
  We'd prefer not to provide a specific answer to that question. TNT keeps logs that track restocking activities, so it can raise suspicion if they observe a large number of new users displaying the speed and proficiency of experienced restockers.
 A safe approach is to begin with a set of settings and gradually adjust them over time. It is advisable to avoid clicking items within a 50-millisecond timeframe and to refrain from rapid haggling within 100 milliseconds. Actions that closely resemble human behavior are less likely to result in account suspensions.
 
