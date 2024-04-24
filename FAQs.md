@@ -1,10 +1,26 @@
 # NeoBuyer+ FAQs
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
 
-# 1. For questions not listed below:
+# For questions not listed below:
  [Create an issue in the NeoBuyer+'s issue page.](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/issues) If it is a pertinent issue, the information provided will either be considered for fixing or implemented in this FAQ list.
 
 <br>
+
+# 1. How can I keep my data through installations? My data keeps deleting every time I update the extension.
+To update the extension correctly, you must **replace all the files** inside the folder you store NeoBuyer+ and your save file will be intact. Refrain from creating new folders or load the extension from different locations. You initiate another instance of the program, resulting in data loss.
+
+Be sure to backup your data constantly. NeoBuyer+ has a configuration preset export and import function under the menu represented below. In there, you can store a copy of your save data for later use.
+
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/f6197adc-7813-4ee6-adee-a6fbe47ac365" />
+</p>
+
+If you are sharing your configuration preset with someone else or in the internet please, **deactivate the red options to protect your identity** these options are marked for a reason. Head to the [https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Export-&-Load-Settings-Presets](Export & Load Settings Presets Wiki Page) for more information on how to progress with this system.
+
+<p align="center">
+  <img src="https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/assets/91705840/b22959ef-256a-4e96-b07c-7c5d29d899bd" />
+</p>
+
 
 # 2. Can I trust the extension to not compromise my security or engage in malicious activities?
 This extension does the contrary, as it gives you enough options to make the installation and its usage as silent and anonymous as possible.
